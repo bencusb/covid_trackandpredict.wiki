@@ -32,4 +32,4 @@ Due to API limitations, we can only ask for around 63 days in a Hungary sized co
 ## jUnit testing
 For the testing, the Graph class tests the least squares method on a linear curve.
 ***
-[In case you don't speek English very well, here's a link to this site in Hungarian, translated with Google Translate<sup>TM</sup>](https://github-com.translate.goog/bencusb/covid_trackandpredict/wiki?_x_tr_sl=auto&_x_tr_tl=hu&_x_tr_hl=hu&_x_tr_pto=nui)
+[In case you don't speak English very well, here's a link to this site in Hungarian, translated with Google Translate<sup>TM</sup>](https://github-com.translate.goog/bencusb/covid_trackandpredict/wiki?_x_tr_sl=auto&_x_tr_tl=hu&_x_tr_hl=hu&_x_tr_pto=nui)
