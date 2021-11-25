@@ -14,7 +14,7 @@ Due to API limitations, we can only ask for around 63 days in a Hungary sized co
 [Presentation(Hungarian)](https://docs.google.com/presentation/d/1tCVRM7kLrMVByNuMZRcI3oHjOFiQOaji5UekDgPCfLs/edit#slide=id.p)
 ***
 ## UML diagram
-<a href="http://karakaip.web.elte.hu/EVP%20kepek/CovidGorbe.jpg"><img alt="Uml diagram" src="http://karakaip.web.elte.hu/EVP%20kepek/CovidGorbe.jpg"></a>
+<a href="http://karakaip.web.elte.hu/EVP%20kepek/CovidGorbe.jpg" target="_blank"><img alt="Uml diagram" src="http://karakaip.web.elte.hu/EVP%20kepek/CovidGorbe.jpg"></a>
 ***
 ## The abstract description of the classes
 
