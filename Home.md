@@ -12,6 +12,8 @@ Due to API limitations, we can only ask for around 63 days in a Hungary sized co
 [Gantt-Diagrams comparison(Hungarian)](https://docs.google.com/document/d/1q_y0Jen8yrySyItZJ4Ff020WZGTAvdZyLtRcP35mDk0/edit#heading=h.fc4s0ju06we2)
 
 [Presentation(Hungarian)](https://docs.google.com/presentation/d/1tCVRM7kLrMVByNuMZRcI3oHjOFiQOaji5UekDgPCfLs/edit#slide=id.p)
+
+[User-Manual(Hungarian)](https://docs.google.com/document/d/1a-Ajg8N2VTzLQr87ygtUaAKILqfKDGDqborZGGnWOk0)
 ***
 ## UML diagram
 <a href="http://karakaip.web.elte.hu/EVP%20kepek/CovidGorbe.jpg" target="_blank"><img alt="Uml diagram" src="http://karakaip.web.elte.hu/EVP%20kepek/CovidGorbe.jpg"></a>
